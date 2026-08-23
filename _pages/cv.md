@@ -1,6 +1,7 @@
 ---
 layout: archive
 title: "CV"
+excerpt: "Curriculum vitae for Eliza Diggins, theoretical astrophysicist and Ph.D. student at UC Berkeley."
 permalink: /cv/
 author_profile: true
 redirect_from:

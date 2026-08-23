@@ -1,6 +1,7 @@
 ---
 permalink: /research/
 title: "Research"
+excerpt: "Research by Eliza Diggins on astrophysical transients—supernovae, gamma-ray bursts, and tidal disruption events—and X-ray astrophysics of galaxy clusters and AGN."
 author_profile: true
 redirect_from:
   - /research.html

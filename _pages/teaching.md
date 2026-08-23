@@ -1,6 +1,7 @@
 ---
 permalink: /teaching/
 title: "Teaching"
+excerpt: "Courses, classroom resources, and demos from Eliza Diggins' teaching in astronomy and physics, from introductory courses to advanced astrophysics and cosmology."
 author_profile: true
 noindex: False
 redirect_from:

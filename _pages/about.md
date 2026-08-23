@@ -1,7 +1,7 @@
 ---
 permalink: /
 title: "About Me"
-excerpt: "About me"
+excerpt: "Eliza Diggins is a theoretical astrophysicist and Ph.D. student at UC Berkeley studying supernovae, gamma-ray bursts, and tidal disruption events, and an advocate for LGBTQIA+ and neurodiverse communities in STEM."
 author_profile: true
 redirect_from: 
   - /about/

@@ -57,18 +57,24 @@ yandex_site_verification :
 
 # Social Sharing
 twitter:
-  username               : &twitter
+  username               : &twitter "DigginsEliza"
 facebook:
   username               :
   app_id                 :
   publisher              :
-og_image                 :  # Open Graph/Twitter default site image
+og_image                 : profile.png # Open Graph/Twitter default site image
 # For specifying social profiles
 # - https://developers.google.com/structured-data/customize/social-profiles
 social:
-  type                   : # Person or Organization (defaults to Person)
-  name                   : # If the user or organization name differs from the site's name
+  type                   : Person # Person or Organization (defaults to Person)
+  name                   : Eliza Diggins # If the user or organization name differs from the site's name
   links: # An array of links to social media profiles
+    - "https://github.com/eliza-diggins"
+    - "https://www.linkedin.com/in/eliza-diggins"
+    - "https://scholar.google.com/citations?user=0UyNHrYAAAAJ"
+    - "http://orcid.org/0009-0005-9389-9098"
+    - "https://twitter.com/DigginsEliza"
+    - "https://www.youtube.com/@elizadiggins"
 
 
 # Analytics

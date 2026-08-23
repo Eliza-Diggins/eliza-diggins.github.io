@@ -1,6 +1,7 @@
 ---
 layout: archive
 title: "Publications"
+excerpt: "Peer-reviewed journal articles, collaborative research, and conference abstracts by Eliza Diggins in computational astrophysics and biomedical data science."
 permalink: /publications/
 author_profile: true
 ---

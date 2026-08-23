@@ -1,6 +1,7 @@
 ---
 permalink: /software/
 title: "Code"
+excerpt: "Scientific software and astrophysics codes used and developed by Eliza Diggins, including simulation, analysis, and modeling tools."
 author_profile: true
 redirect_from: 
   - /code/
@@ -166,7 +167,7 @@ Astrophysics Codes
 <div class="panel">
 <div class="container">
   <div class="card">
-    <img src="https://raw.githubusercontent.com/yt-project/yt/main/doc/source/_static/yt_logo.png"/>
+    <img src="https://raw.githubusercontent.com/yt-project/yt/main/doc/source/_static/yt_logo.png" alt="The yt Project logo" loading="lazy"/>
     <div class="card__content">
       <h2>The yt Project</h2>
       <p>
@@ -177,7 +178,7 @@ Astrophysics Codes
     </div>
   </div>
   <div class="card">
-    <img src="http://pynbody.github.io/pynbody/_static/logo.svg"/>
+    <img src="http://pynbody.github.io/pynbody/_static/logo.svg" alt="pynbody logo" loading="lazy"/>
     <div class="card__content">
       <h2>pynbody</h2>
       <p>
@@ -195,7 +196,7 @@ Astrophysics Codes
 <div class="panel">
 <div class="container">
   <div class="card">
-    <img src="/assets/images/ramses.png"/>
+    <img src="/assets/images/ramses.png" alt="RAMSES hydrodynamics simulation code logo" loading="lazy"/>
     <div class="card__content">
       <h2>RAMSES</h2>
       <p>
@@ -213,7 +214,7 @@ Astrophysics Codes
 <div class="panel">
 <div class="container">
   <div class="card">
-    <img src="/assets/images/cluster_generator_logo.png"/>
+    <img src="/assets/images/cluster_generator_logo.png" alt="Cluster Generator logo" loading="lazy"/>
     <div class="card__content">
       <h2>Cluster Generator</h2>
       <p>

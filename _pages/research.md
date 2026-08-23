@@ -11,46 +11,22 @@ customjs:
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
 
 I am currently a graduate fellow in astrophysics at the [University of California, Berkeley](www.berkeley.edu),
-Berkeley, where my work centers on the physics of large-scale cosmic
-structures and the plasma processes that shape them. Before this, I
-held research roles at the [University of Utah](https://www.physics.utah.edu/) in both astrophysics and
+Berkeley, where I work in the Transients, Extragalactic group (TREX) studying the most extreme explosions in the universe.
+This includes supernovae, gamma ray bursts (GRBs), tidal disruption events (TDEs), and other transient phenomena.
+My research focuses bridging  theory and observation to model and understand these transients, their host environments, and their emission mechanisms.
+Before this, I held research roles at the [University of Utah](https://www.physics.utah.edu/) in both astrophysics and
 biomedical data science.
 
-My present research focuses on using simulations, theory, and observational analysis to probe
-the interplay between gravity, dark matter, and baryonic physics in
-cosmic environments. In particular, I:
+My present research focuses on theory, modeling, and observation of various classes of astrophysical transients. In particular,
+I am currently interested in some of the following topics:
 
-- Model the thermodynamics and dynamics of galaxy clusters to constrain fundamental physics
-  and understand structure formation.
-- Investigate plasma microphysics — turbulence, shocks, conduction, and viscosity — in the intracluster
-  and intergalactic medium, and their observational consequences.
-- Develop and apply numerical methods for non-Cartesian geometries 
-  and high-performance simulation analysis.
-- Explore interdisciplinary applications of astrophysical modeling techniques to 
-  large-scale datasets in other domains.
-
-## Astrophysical Modeling and Theory
-
-My primary research focuses on astrophysical dynamics, modeling, and simulation. A few of the 
-things that I have worked on include:
-
-- the modeling of equilibrated galaxy clusters with various, non-ideal properties including
-  anisotropic velocity dispersions, non-thermal pressure support, and non-spherical geometries. 
-  By developing methods to study these more realistic systems, we can better understand the biases
-  that arise when using galaxy clusters as cosmological probes.
-- Galaxy cluster models in non-Newtonian gravitational paradigms, including Modified Newtonian Dynamics (MOND)
-  and emergent gravity. These models help us understand how galaxy clusters can be used to test
-  alternative theories of gravity, and what the implications are for our understanding of dark matter.
-  This work resulted in constraints for extensions of MOND using galaxy clusters 
-  ([Diggins+2025](https://iopscience.iop.org/article/10.3847/1538-4357/adea3f/meta))
-- The development (in collaboration with [John ZuHone](https://jzuhone.github.io/)) of 
-  the [cluster generator](https://github.com/jzuhone/cluster_generator) code, a Python package
-  for generating equilibrium models of galaxy clusters with various properties. Additionally,
-  the need for a universal toolkit for astrophysical modeling has motivated my development of
-  the [Pisces Project](https://github.com/Pisces-Project/Pisces), a modular framework for building
-  and initializing astrophysical systems in arbitrary geometries and with a variety of physical
-  properties. Pisces is designed to be extensible and user-friendly, with the goal of making
-  astrophysical modeling more accessible to a broader community.
+- The nature of luminous fast blue optical transients (LFBOTs) and their progenitors.
+- Methods for improving the study of transients in the radio band, particularly synchrotron modeling beyond the
+  standard equipartition assumption.
+- The role of binary interactions in shaping the circumstellar environments of massive stars and their subsequent
+  explosive deaths.
+- The use of machine learning and data-driven approaches to classify and analyze transient events in large-scale surveys.
+- The source of FRB dispersion measures and their use in cosmological inference.
 
 ## X-Ray Astrophysics
 

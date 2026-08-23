@@ -16,9 +16,9 @@ customjs:
 <img src="/files/eliza_oncs_speech.jpg" alt="Eliza Diggins giving a speech at the ONCS gala." style="display: block; margin: 0 auto; width: 100%; max-width: 1200px; border-radius: 10px; margin-bottom: 20px;">
 
 Hello! I’m Eliza Diggins, a theoretical astrophysicist and Ph.D. student at the [University of California, Berkeley](www.berkeley.edu).
-My research focuses on the dynamics of large structures in the universe and what they can tell us about fundamental physics like
-the nature of gravity, dark matter, and dark energy. I combine high-resolution simulations of the universe with observational data
-and analytical methods to study these connections between our universe and the laws that govern it.
+I work in the Transients, Extragalactic group (TREX), where I study the most extreme explosions in the universe. This includes
+supernovae, gamma ray bursts (GRBs), tidal disruption events (TDEs), and other transient phenomena. My research focuses bridging
+theory and observation to model and understand these transients, their host environments, and their emission mechanisms.
 
 Before joining the department at Berkeley, I was based at the [University of Utah](https://www.utah.edu/), where I earned
 my undergraduate degrees in Physics and Mathematics and held dual research roles in both the 
@@ -37,16 +37,19 @@ physics—from quantum mechanics and plasma physics to fluid dynamics and genera
 spans multiple scales and systems, using astrophysics as a lens to understand the laws that govern
 the universe and, in turn, using those laws to deepen our understanding of the systems we observe.
 I work across theory, computation, and data analysis—developing numerical tools, running
-large-scale simulations, and applying analytical methods to study phenomena such as galaxy clusters,
-cosmic structure formation, plasma microphysics, and the dynamics of astrophysical fluids.
+large-scale simulations, and applying analytical methods to study phenomena such as supernovae, gamma ray bursts,
+and tidal disruption events. My work is highly interdisciplinary, drawing on concepts from plasma physics,
+fluid dynamics, and high-energy astrophysics to model the complex processes that drive these cosmic explosions.
 
 **Topics I'm Currently Interested In:**
 
-- The nature of astrophysical plasmas, in particular their non-ideal behavior (e.g., turbulence, conduction, viscosity) 
-  and the influence these processes have on observable properties of various systems.
-- The thermodynamics of hot plasma in galaxy clusters; particularly its influence on X-ray and Sunyaev-Zel'dovich observables.
-- The inconsistencies in galaxy cluster cosmology.
-
+- The nature of luminous fast blue optical transients (LFBOTs) and their progenitors.
+- Methods for improving the study of transients in the radio band, particularly synchrotron modeling beyond the
+  standard equipartition assumption.
+- The role of binary interactions in shaping the circumstellar environments of massive stars and their subsequent
+  explosive deaths.
+- The use of machine learning and data-driven approaches to classify and analyze transient events in large-scale surveys.
+- The source of FRB dispersion measures and their use in cosmological inference.
 
 ## <i class="fi fi-rr-megaphone"></i> Advocacy and Outreach:
 

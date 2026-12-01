@@ -23,5 +23,10 @@ var addressPoints = [
     "Berkeley, California",
     37.8708393,
     -122.272863
+  ],
+  [
+    "Santa Barbara, California",
+    34.4221319,
+    -119.7026673
   ]
 ];

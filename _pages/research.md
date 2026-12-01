@@ -1,7 +1,7 @@
 ---
 permalink: /research/
 title: "Research"
-excerpt: "Research by Eliza Diggins on astrophysical transients—supernovae, gamma-ray bursts, and tidal disruption events—and X-ray astrophysics of galaxy clusters and AGN."
+excerpt: "Research by Eliza Diggins on astrophysical transients—LFBOTs, fast radio bursts, supernovae, and tidal disruption events—including the Trilobite modeling code and the UVEX mission, and X-ray astrophysics of galaxy clusters."
 author_profile: true
 redirect_from:
   - /research.html
@@ -11,10 +11,10 @@ customjs:
 
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
 
-I am currently a graduate fellow in astrophysics at the [University of California, Berkeley](www.berkeley.edu),
-Berkeley, where I work in the Transients, Extragalactic group (TREX) studying the most extreme explosions in the universe.
-This includes supernovae, gamma ray bursts (GRBs), tidal disruption events (TDEs), and other transient phenomena.
-My research focuses bridging  theory and observation to model and understand these transients, their host environments, and their emission mechanisms.
+I am currently a graduate fellow in astrophysics at the [University of California, Berkeley](https://www.berkeley.edu),
+where I work in the [Transients, Extragalactic group (TREX)](https://github.com/TransientsExtragalactic) studying the most extreme explosions in the universe.
+This includes supernovae, gamma ray bursts (GRBs), tidal disruption events (TDEs), fast radio bursts (FRBs), and other transient phenomena.
+My research focuses on bridging theory and observation to model and understand these transients, their host environments, and their emission mechanisms.
 Before this, I held research roles at the [University of Utah](https://www.physics.utah.edu/) in both astrophysics and
 biomedical data science.
 
@@ -28,6 +28,37 @@ I am currently interested in some of the following topics:
   explosive deaths.
 - The use of machine learning and data-driven approaches to classify and analyze transient events in large-scale surveys.
 - The source of FRB dispersion measures and their use in cosmological inference.
+
+### Theory and Modeling: Trilobite
+
+Much of my theoretical work in TREX is built into [**Trilobite**](https://transientsextragalactic.github.io/Trilobite/dev/index.html),
+an open-source Python ecosystem for rapid-deployment modeling of astrophysical transients that I develop and maintain
+together with the group. Trilobite provides modular physics components (dynamics, radiation, opacity, and more)
+that can be assembled into custom transient models, along with inference tools for fitting those models to
+observations and constraining their physical parameters. It is designed to make detailed, physically motivated modeling of
+shock-powered emission from GRBs, TDEs, supernovae, LFBOTs, and other transients fast enough to be used routinely
+rather than as a one-off exercise. The [source code](https://github.com/TransientsExtragalactic/Trilobite) is available on GitHub.
+
+### Fast Radio Bursts
+
+A number of repeating FRBs show dispersion-measure excesses far larger than their host galaxies' diffuse gas can
+explain, and they are found preferentially in low-metallicity dwarf galaxies. In collaboration with
+Calvin Leung and Wenbin Lu, I have investigated whether the H II regions surrounding young, massive stellar
+associations can account for both observations. Using a semianalytic model together with radiation-hydrodynamic
+simulations, we showed that dust absorption of ionizing photons makes extreme dispersion measures most likely in
+young, dust-poor, low-metallicity environments. This result also suggests a route toward cleaner FRB samples for
+using dispersion measures to probe the intergalactic medium. See the paper,
+[*High Dispersion-measure Fast Radio Bursts from Young, Dust-poor H II Regions*](https://iopscience.iop.org/article/10.3847/2041-8213/aebeca)
+(Diggins, Leung & Lu 2026, ApJL), and my [associated talk](/talks/2026-10-01-Berkeley-AstroLunch).
+
+### UVEX
+
+I am a member of the science team for the [Ultraviolet Explorer (UVEX)](https://www.uvex.caltech.edu/page/science-team),
+a NASA mission led by Caltech that will carry out deep, all-sky surveys in the ultraviolet and open up the
+time-domain UV sky. Within the team, I lead survey simulation and transient injection studies: end-to-end simulations
+that inject populations of kilonovae, TDEs, LFBOTs, supernovae, and other transients into realistic UVEX survey
+schedules to forecast what the mission will detect and how best to design and use its surveys. This work is carried
+out in the open-source [`uvex-transients`](https://github.com/TransientsExtragalactic/uvex-transients) package.
 
 ## X-Ray Astrophysics
 
